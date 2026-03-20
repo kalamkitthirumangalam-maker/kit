@@ -1,0 +1,22 @@
+{
+  "name": "github-ready-backend",
+  "version": "1.0.0",
+  "description": "GitHub-ready Node.js backend for OCR ingredient and expiry analysis",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "ocr",
+    "pubchem",
+    "backend"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.7.9",
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
